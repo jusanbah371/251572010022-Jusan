@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #dbeafe, #f8fafc);
+    color: #333;
+    margin: 0;
+    padding: 40px;
+}
+
+h1 {
+    color: #1d4ed8;
+    text-align: center;
+}
+
+h2 {
+    color: #2563eb;
+    border-left: 6px solid #2563eb;
+    padding-left: 10px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+}
